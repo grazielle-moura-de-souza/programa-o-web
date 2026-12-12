@@ -1,0 +1,7 @@
+Josefina;0
+Eduardo;10
+Grazielle;1989
+Vanessa;0
+José;0
+Jesus;150000
+Marcos;100

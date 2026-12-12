@@ -1,0 +1,37 @@
+<section class="apresentacao">
+
+    <h2>Bem-vindo à Loja Tech!</h2>
+
+    <p>
+        Encontre produtos de tecnologia para facilitar seu dia a dia.
+    </p>
+
+</section>
+
+<section class="produtos">
+
+    <h2>Nossos Produtos</h2>
+
+    <div class="lista-produtos">
+
+        {{#each produtos}}
+
+        <div class="card-produto">
+
+            <h3>{{nome}}</h3>
+
+            <p class="preco">
+                R$ {{preco}}
+            </p>
+
+            <a href="/produto/{{id}}" class="botao">
+                Ver detalhes
+            </a>
+
+        </div>
+
+        {{/each}}
+
+    </div>
+
+</section>

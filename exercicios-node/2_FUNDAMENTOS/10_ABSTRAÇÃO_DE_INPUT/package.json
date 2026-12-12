@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "inquirer": "^14.1.0"
+  }
+}
